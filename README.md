@@ -42,4 +42,16 @@ Compilador: Programa que traduce el código fuente (lenguaje de alto nivel) a c�
 
 API (Application Programming Interface): Conjunto de reglas que permiten que diferentes aplicaciones se comuniquen entre sí.
 ---
+## Términos de Hardware
+
+El hardware es el conjunto de componentes físicos de un computador, es decir, todas las partes que se pueden ver y tocar, como el teclado, el monitor, la CPU y los dispositivos de almacenamiento.
+
+### CPU (Unidad Central de Procesamiento)
+Es el componente principal del computador y es conocido como el “cerebro” del sistema. Se encarga de interpretar y ejecutar las instrucciones de los programas, realizar cálculos matemáticos y lógicos, y controlar el funcionamiento de todos los demás componentes. Su rendimiento influye directamente en la velocidad y capacidad de respuesta del equipo.
+
+### RAM (Memoria de Acceso Aleatorio)
+Es la memoria temporal del computador donde se almacenan los programas y datos que se están utilizando en ese momento. Permite acceder a la información de manera rápida, lo que hace que las aplicaciones funcionen de forma fluida. Es volátil, lo que significa que su contenido se borra cuando el equipo se apaga o se reinicia.
+
+### SSD (Unidad de Estado Sólido)
+Es un dispositivo de almacenamiento que guarda la información de forma permanente, incluso cuando el computador está apagado. A diferencia de los discos duros tradicionales (HDD), no tiene partes móviles, lo que lo hace más rápido, silencioso y resistente. Gracias a esto, mejora significativamente el arranque del sistema y la carga de programas.
 *Ultima actualizacion: [5/03/2026]*
